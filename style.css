@@ -196,3 +196,22 @@ main section.inline{padding-inline:0}
 @media(max-width:899px){.cue{background:var(--pale);border-top:1px solid rgb(43 15 25/.18)}}
 @media(max-width:760px){.hero .hero-words p.acts{display:flex!important;flex-flow:row nowrap!important;width:auto!important;max-width:none!important;gap:10px}.hero .hero-words p.acts>.btn{flex:1 1 0;width:auto!important;padding-inline:6px}}
 @media(max-width:760px){.hero .view{margin-top:42px}.hero .dhow{width:min(48vw,280px)}}
+
+/* the horizon: one line across the page, and a dhow that sails along it to the page you choose */
+.bar{border-bottom:1.5px solid currentColor;padding-block:12px 26px}
+.boat{position:absolute;left:0;bottom:-3px;width:46px;height:34px;pointer-events:none;translate:calc(var(--x,110px) - 23px) 0}.boat svg{display:block;width:100%;height:100%;overflow:visible;transition:scale .25s,rotate .5s}.boat.west svg{scale:-1 1}
+.boat .canvas{fill:#fff;stroke:currentColor;stroke-width:1.2}.boat .spar{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}.boat .hull{fill:var(--wine)}.p-entertainment .boat .canvas,.p-entertainment .boat .hull{fill:var(--sun)}
+@media(min-width:1241px){.bar nav{gap:4px 26px}.bar nav a{font:400 21px/1 var(--d);letter-spacing:.005em}.bar nav a:hover{text-decoration:none}.bar.sails nav a[aria-current]{text-decoration:none}.bar nav a[aria-current]{color:var(--wine)}.p-entertainment .bar nav a[aria-current]{color:var(--sun)}}
+@media(max-width:760px){.bar{padding-block:8px 20px}.boat{width:38px;height:28px;translate:calc(var(--x,90px) - 19px) 0}}
+@media(prefers-reduced-motion:no-preference){.boat.go{transition:translate .95s cubic-bezier(.35,.1,.2,1)}.boat.go.under svg{rotate:-5deg}.boat.go.under.west svg{rotate:5deg}}
+#menu nav a{position:relative;border-bottom:1px solid rgb(255 255 255/.28)}#menu nav a[aria-current]::after{content:"";position:absolute;right:6px;bottom:-1px;width:44px;height:36px;background:var(--sun);clip-path:polygon(18% 72%,72% 0,66% 72%,96% 76%,84% 100%,18% 100%,4% 76%)}
+
+/* the invitation to go on, wide screens: a folded slip standing on the lower edge */
+@media(min-width:900px){.cue{background:#fff;color:var(--wine);padding:19px 30px 13px;clip-path:polygon(0 11px,50% 0,100% 11px,100% 100%,0 100%)}.cue:hover{background:var(--wine);color:#fff}}
+@media(min-width:1241px) and (max-width:1380px){.bar{gap:20px}.bar nav{gap:4px 17px}.bar nav a{font-size:20px}}
+@media(min-width:900px){.p-contact .cue{display:none}}
+.has-menu .bar{position:relative}@media(max-width:760px){.bar{position:relative}}
+@media(min-width:900px){.cue{background:var(--wine);color:#fff}.cue:hover{background:var(--ink)}.p-entertainment .cue{background:var(--sun);color:var(--ink)}.p-entertainment .cue:hover{background:#fff}}
+@media(min-width:900px){.p-catering .cue{left:26%}}
+@media(max-width:760px){html:not(:has(.p-menu)){scroll-padding-top:24px}#send{scroll-margin-top:0}}
+@media(max-width:350px){.talk .big-tel{font-size:42px}}
