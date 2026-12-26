@@ -195,4 +195,4 @@ main section.inline{padding-inline:0}
 @media(max-width:600px){main .acts:has(>.btn+.btn){flex-wrap:nowrap;gap:10px}main .acts:has(>.btn+.btn)>.btn{flex:1 1 auto;padding-inline:8px;font-size:16px;text-align:center;line-height:1.2}.hero-words .acts>.btn{white-space:nowrap}}
 @media(max-width:899px){.cue{background:var(--pale);border-top:1px solid rgb(43 15 25/.18)}}
 @media(max-width:760px){.hero .hero-words p.acts{display:flex!important;flex-flow:row nowrap!important;width:auto!important;max-width:none!important;gap:10px}.hero .hero-words p.acts>.btn{flex:1 1 0;width:auto!important;padding-inline:6px}}
-@media(max-width:760px){.hero .view{margin-top:42px}.hero .dhow{width:min(55vw,300px)}}
+@media(max-width:760px){.hero .view{margin-top:42px}.hero .dhow{width:min(48vw,280px)}}
